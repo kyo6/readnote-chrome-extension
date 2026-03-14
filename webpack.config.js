@@ -71,6 +71,7 @@ var options = {
           {
             loader: 'sass-loader',
             options: {
+              api: 'modern',
               sourceMap: true,
             },
           },
@@ -133,7 +134,10 @@ var options = {
       .concat(['.js', '.jsx', '.ts', '.tsx', '.css']),
   },
   plugins: [
-    isDevelopment && new ReactRefreshWebpackPlugin(),
+    isDevelopment &&
+      new ReactRefreshWebpackPlugin({
+        exclude: [/node_modules/, /contentScript/],
+      }),
     new CleanWebpackPlugin({ verbose: false }),
     new webpack.ProgressPlugin(),
     // expose and write the allowed env vars on the compiled bundle
