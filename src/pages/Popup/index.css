@@ -1,14 +1,24 @@
 body {
-  width: 600px;
-  height: 260px;
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
+  background-color: rgb(245, 243, 238);
   position: relative;
+}
+
+.bg-sand {
+  background-color: rgb(232, 227, 216);
+}
+
+.text-charcoal {
+  color: rgb(26, 24, 21);
+}
+
+.font-serif {
+  font-family: Georgia, Cambria, "Times New Roman", serif;
 }
 
 code {

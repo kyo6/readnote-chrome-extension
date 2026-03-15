@@ -145,13 +145,13 @@ const Popup = () => {
         )}
       </header>
       
-      <div className="popup-content">
+      <div className="popup-content font-serif text-charcoal">
         {items.length === 0 ? (
           <div className="empty-state">还没有任何收藏记录哦</div>
         ) : (
           <ul className="item-list">
             {items.map(item => (
-              <li key={item.id} className="item-card">
+              <li key={item.id} className="item-card bg-sand">
                 {editingId === item.id ? (
                   <div className="edit-container">
                     <textarea 

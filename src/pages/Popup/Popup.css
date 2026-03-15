@@ -7,7 +7,7 @@
   --color-bg-danger: #fee2e2;
   --color-bg-danger-hover: #fecaca;
   --color-text-primary: #111827;
-  --color-text-body: #374151;
+  --color-text-body: #1a1815;
   --color-text-secondary: #6b7280;
   --color-text-muted: #9ca3af;
   --color-border: #e5e7eb;
@@ -63,15 +63,7 @@
   display: flex;
   flex-direction: column;
   height: 100%;
-}
-
-body {
-  margin: 0;
-  padding: 0;
-  width: var(--size-popup-width);
-  height: var(--size-popup-height);
-  font-family: var(--font-family-base);
-  background-color: var(--color-bg-base);
+  width: 600px;
 }
 
 .popup-header {
